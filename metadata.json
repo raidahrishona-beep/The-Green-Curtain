@@ -1,0 +1,6 @@
+{
+  "name": "The Green Curtain",
+  "description": "An interactive exploration pulling back the curtain on clean energy to reveal the fossil fuels, mining, and industrial supply chains powering the green transition.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
